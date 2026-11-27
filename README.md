@@ -50,6 +50,12 @@
   <img src="https://skillicons.dev/icons?i=linux,redhat,bsd,windows,apple,aws,azure,gcp,vercel,cloudflare&theme=dark&perline=5" alt="Cloud & Operating Systems">
 </p>
 
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,neovim,postman,figma,obsidian,notion&theme=dark&perline=6" alt="Tools">
+</p>
+
 ## 🚀 Featured projects
 
 | Project | What it does | Stack |
